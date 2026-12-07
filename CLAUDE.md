@@ -5,8 +5,8 @@ Site de uma página feito com a skill **site-institucional**. Este arquivo guard
 ## Stack
 - HTML + CSS + JS puros. Sem framework, sem build.
 - `index.html` conteúdo e SEO · `css/style.css` visual (cores no `:root`, modelos no fim) · `css/efeitos.css` + `js/efeitos.js` efeitos · `js/main.js` movimento base · `assets/img/` imagens.
-- **Modelo:** Negócio local (`local`) · **Nicho:** restaurante
-- **Seções (ordem):** hero-h-spot, faixa, servicos, como-funciona, atendimento, faq, cta
+- **Modelo:** Vibrante (`vibrante`) · **Nicho:** restaurante
+- **Seções (ordem):** hero-b-nome, faixa, servicos-foto, planos, atendimento, faq, cta
 - Para trocar modelo/seções: editar o `cliente.json` e remontar com `novo_site.py --forcar` (ATENÇÃO: perde os textos já escritos; prefira mover/copiar seções à mão a partir de `assets/template/secoes/` da skill).
 - Ver localmente: `python3 -m http.server 8000` → http://localhost:8000
 - Publicação: Vercel (pasta inteira, sem configuração de build). `vercel.json` já define cache.
@@ -28,7 +28,7 @@ Site de uma página feito com a skill **site-institucional**. Este arquivo guard
 - **Tom de voz:** Descontraído e direto, com apetite. Usar 'você'.
 - **WhatsApp:** 5515999999999 · **Instagram:** @fornalhaburger
 - **Domínio:** https://fornalha-burger.vercel.app
-- **Estilo de banner:** hero-h-spot
+- **Estilo de banner:** hero-b-nome
 
 ## Cores (da logo)
 - `--accent: #F2A93B`

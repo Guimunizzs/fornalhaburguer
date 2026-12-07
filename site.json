@@ -3,24 +3,24 @@
   "nicho": "restaurante",
   "cidade": "Cerquilho",
   "uf": "SP",
-  "modelo": "local",
-  "banner": "hero-h-spot",
+  "modelo": "vibrante",
+  "banner": "hero-b-nome",
   "tema": "escuro",
-  "destaque": "serif",
+  "destaque": "mark",
   "secoes": [
     "faixa",
-    "servicos",
-    "como-funciona",
+    "servicos-foto",
+    "planos",
     "atendimento",
     "faq",
     "cta"
   ],
   "efeitos": [
-    "bg-grid",
-    "bg-spotlight",
+    "bg-aurora",
     "border-beam",
-    "btn--pulse",
-    "marquee"
+    "btn--shimmer",
+    "marquee",
+    "scroll-progress"
   ],
   "accent": "#F2A93B",
   "fontes": "family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@1",
