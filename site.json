@@ -1,0 +1,29 @@
+{
+  "nome": "Fornalha Burger",
+  "nicho": "restaurante",
+  "cidade": "Cerquilho",
+  "uf": "SP",
+  "modelo": "local",
+  "banner": "hero-h-spot",
+  "tema": "escuro",
+  "destaque": "serif",
+  "secoes": [
+    "faixa",
+    "servicos",
+    "como-funciona",
+    "atendimento",
+    "faq",
+    "cta"
+  ],
+  "efeitos": [
+    "bg-grid",
+    "bg-spotlight",
+    "border-beam",
+    "btn--pulse",
+    "marquee"
+  ],
+  "accent": "#F2A93B",
+  "fontes": "family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600&family=Instrument+Serif:ital@1",
+  "data": "2026-12-07",
+  "dominio": "https://fornalha-burger.vercel.app"
+}
